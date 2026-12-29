@@ -1,0 +1,11 @@
+target/
+data/
+logs/
+*.class
+*.log
+.idea/
+*.iml
+.vscode/
+.DS_Store
+# Machine-specific overrides (real DB passwords, JWT secret)
+src/main/resources/application-local.properties

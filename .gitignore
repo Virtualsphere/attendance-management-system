@@ -1,0 +1,23 @@
+# Build output
+Backend/target/
+Desktop-Application/bin/
+Desktop-Application/build/
+Desktop-Application/dist/
+*.class
+
+# Runtime data (demo H2 database, logs)
+Backend/data/
+logs/
+*.log
+
+# Local overrides (real DB passwords, JWT secret)
+Backend/src/main/resources/application-local.properties
+.env
+
+# IDE / OS
+.idea/
+*.iml
+.vscode/
+.metadata/
+.DS_Store
+Thumbs.db

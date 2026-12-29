@@ -1,0 +1,13 @@
+package com.virtualsphere.attendance.backend.repository;
+
+import com.virtualsphere.attendance.backend.model.Employee;
+import org.springframework.data.jpa.repository.JpaRepository;
+
+import java.util.Optional;
+
+public interface EmployeeRepository extends JpaRepository<Employee, Long> {
+
+    Optional<Employee> findByEpc(String epc);
+
+    Optional<Employee> findByEmployeeCodeIgnoreCase(String employeeCode);
+}
